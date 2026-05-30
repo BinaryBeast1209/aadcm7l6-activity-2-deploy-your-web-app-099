@@ -1,0 +1,4 @@
+[build]
+directory = "public"
+[build.environment]
+NODE_ENV = "production"
